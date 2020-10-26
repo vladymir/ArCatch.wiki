@@ -1,6 +1,6 @@
 # Link para a dissertação que originou a ferramenta:
 
-![Dissertação](http://mdcc.ufc.br/teses-e-dissertacoes/doc_download/321-242-juarez-de-lima-meneses-filho)
+http://mdcc.ufc.br/teses-e-dissertacoes/doc_download/321-242-juarez-de-lima-meneses-filho
 
 # Sintaxe do Arcatch
 
